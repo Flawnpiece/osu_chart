@@ -1,0 +1,12 @@
+osu_path = 'C:\Users\yourusername\AppData\Local\osu!'
+target_collection_name = "collection_name"
+mods = ["DoubleTime", "Nightcore"] # Write full names (DoubleTime instead of DT), NoFail is already included
+obsidian_path = 'C:\Users\yourusername\Documents\Obsidian Vault\charts\ranks.md'
+
+[start_time]
+year = 2026
+month = 7
+day = 24
+hour = 0
+min = 0
+# start at midnight your time, charting is done by the day
